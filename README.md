@@ -5,7 +5,7 @@ It combines **Jupyter-based data preparation**, **Supabase vector search**, and 
 
 ---
 
-## 🚀 Overview
+## 🚀 Overview. - addition
 
 NutriGen leverages the power of:
 - **LLM embeddings & retrieval** for understanding nutrition documents
